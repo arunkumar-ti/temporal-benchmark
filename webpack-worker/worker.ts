@@ -108,7 +108,7 @@ async function run() {
     maxConcurrentWorkflowTaskExecutions: 2,
   });
 
-  console.log("🚀 esbuild worker started");
+  console.log("🚀 webpack worker started");
   console.log("👉 Press CTRL + C after ~30–60 seconds to stop and see results");
 
   // ✅ Manual shutdown
